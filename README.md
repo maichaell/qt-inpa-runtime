@@ -1,3 +1,6 @@
+This is based on IPO file format documentation from the
+[emdzej/inpax](https://github.com/emdzej/inpax) project.
+
 # INPA Qt Runtime
 
 A Qt/C++ implementation of a BMW INPA `.IPO` bytecode interpreter and runtime. This project decodes compiled INPA diagnostic script files and executes them with a text-based display, allowing navigation between screens just like the original INPA tool.
@@ -158,5 +161,4 @@ qt-inpa-runtime/
 ```
 
 
-This is based on IPO file format documentation from the
-[emdzej/inpax](https://github.com/emdzej/inpax) project.
+
